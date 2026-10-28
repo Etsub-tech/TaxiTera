@@ -1,8 +1,5 @@
 node_modules/
 dist/
-.env
-.env.local
-.vscode/
 .DS_Store
 npm-debug.log
 yarn-error.log
@@ -11,3 +8,4 @@ coverage/
 .DS_Store
 .idea/
 VITE_GOOGLE_GEOCODE_API_KEY=your_google_api_key_here
+config.bat
